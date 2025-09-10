@@ -1,0 +1,47 @@
+Nama    : Eduardus Farrel Tirtawinata
+NIM     : 00000069931
+
+Soal : 
+
+1. Jelaskan multidimensional arrays dan berikan contoh.  
+2. Sebutkan dan jelaskan 13 method-method string dalam Java   
+3. Sebutkan 2 keuntungan Immutability dalam Java. 
+
+Jawab : 
+
+1. Multidimensional arrays adalah struktur data dalam pemrograman Java (dan bahasa pemrograman lainnya) yang memungkinkan kita untuk 
+menyimpan data dalam bentuk array yang terdiri dari beberapa dimensi. Ini berarti setiap elemen dalam array dapat memiliki beberapa 
+indeks untuk mengaksesnya.
+
+    Contoh : int[][] twoDimArray = new int[3][2];
+
+Di sini, kita mendefinisikan sebuah array dua dimensi dengan tiga baris dan dua kolom. Jadi, kita memiliki akses ke elemen-elemen 
+array seperti twoDimArray[0][0], twoDimArray[0][1], twoDimArray[1][0], dan seterusnya.
+
+2. Tiga belas metode yang sering digunakan dalam kelas String dalam Java:
+
+- length(): Mengembalikan panjang string.
+- charAt(int index): Mengembalikan karakter di posisi tertentu dalam string.
+- substring(int beginIndex): Mengembalikan sub-string mulai dari indeks yang ditentukan hingga akhir string.
+- substring(int beginIndex, int endIndex): Mengembalikan sub-string mulai dari indeks awal hingga indeks sebelum indeks akhir.
+- equals(Object obj): Membandingkan string dengan objek lain untuk kesamaan.
+- equalsIgnoreCase(String anotherString): Membandingkan string tanpa memperhatikan kapitalisasi huruf.
+- contains(CharSequence s): Memeriksa apakah string mengandung sub-string tertentu.
+- indexOf(int ch): Mengembalikan indeks pertama dari karakter tertentu dalam string.
+- lastIndexOf(int ch): Mengembalikan indeks terakhir dari karakter tertentu dalam string.
+- toUpperCase(): Mengubah semua karakter dalam string menjadi huruf kapital.
+- toLowerCase(): Mengubah semua karakter dalam string menjadi huruf kecil.
+- trim(): Menghapus spasi di awal dan akhir string.
+- replace(CharSequence target, CharSequence replacement): Mengganti semua kemunculan sub-string target dengan sub-string pengganti.
+
+3. Dua keuntungan Immutability dalam Java :
+
+a. Thread Safety: Karena string tidak dapat diubah setelah dibuat, mereka aman untuk digunakan secara bersamaan oleh beberapa thread 
+tanpa risiko perubahan yang tidak terduga. Ini mengurangi kebutuhan untuk sinkronisasi eksternal dalam lingkungan multithreading.
+
+b. Caching: Dalam banyak kasus, string yang sama mungkin digunakan berulang kali dalam program. Karena string adalah immutable, Java dapat 
+menyimpannya di cache dan menggunakan referensi yang sama untuk string yang sama di beberapa bagian kode. Ini mengurangi penggunaan memori 
+dan meningkatkan kinerja.
+
+Dengan menggunakan string yang immutable, Java mendukung pengembangan aplikasi yang lebih aman dan efisien, terutama dalam konteks pengolahan 
+data konkuren dan pengoptimalan memori.
